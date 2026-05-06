@@ -14,11 +14,11 @@ public class Penguin  extends  Bird implements Flying, SpecialTrick {
 
     @Override
     public void fly() {
-
+        System.out.printf("Penguin %s does not fly.\n", name);
     }
 
     @Override
     public void trick() {
-
+        System.out.printf("Penguin %s slides on their belly.\n", name);
     }
 }

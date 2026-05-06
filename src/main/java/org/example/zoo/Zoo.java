@@ -23,7 +23,7 @@ public class Zoo {
 
     public void allFlyingBirdsFly() {
         for (Animal animal : animals) {
-            if (animal instanceof Flying){
+            if (animal instanceof Flying) {
                 Flying bird = (Flying) animal;
                 bird.fly();
             }

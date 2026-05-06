@@ -37,6 +37,6 @@ public class Main {
 
         Penguin penguin = new Penguin("Addy", "Penguin", 5);
 
-    }
+    }// Прочитать про солид принцип
 
 }
