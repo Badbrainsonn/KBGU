@@ -1,5 +1,5 @@
 package org.example.zoo;
 
-public interface SpecialTrick {
+public interface Trainable {
     void trick();
 }
